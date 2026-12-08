@@ -2,6 +2,9 @@
 
 All notable changes to the metaphactory sample apps are documented here.
 
+## 6.2.0
+
+- Update sample apps for metaphactory 6.2.0
 
 ## 6.1.0
 
